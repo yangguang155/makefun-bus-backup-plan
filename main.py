@@ -15,7 +15,11 @@ ENTRY = (
 
 
 def write_entry() -> str:
-    """Write the sentence where the grader expects it."""
+    """Write the sentence where the grader expects it.
+
+    Single line, no trailing newline: the gate counts characters,
+    and the last words ("backup plan with doors") must land clean.
+    """
     assert '\n' not in ENTRY
     assert '\r' not in ENTRY
     assert 1 <= len(ENTRY) <= 200

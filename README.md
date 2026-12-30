@@ -15,3 +15,7 @@ python3 main.py
 ```
 
 Writes the entry to `/output/entry.txt` (UTF-8, single line, 176 characters, gate 1-200). Set `MAKEFUN_OUTPUT_DIR` to write elsewhere.
+
+## Notes
+
+The count (212 taps) and the clock (8:14) do the accusing; the excuse never raises its voice. Six weeks of silence against one wave is the whole betrayal, and "backup plan with doors" is the bus naming what it refuses to be.
