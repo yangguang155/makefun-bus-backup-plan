@@ -18,4 +18,4 @@ Writes the entry to `/output/entry.txt` (UTF-8, single line, 176 characters, gat
 
 ## Notes
 
-The count (212 taps) and the clock (8:14) do the accusing; the excuse never raises its voice. Six weeks of silence against one wave is the whole betrayal, and "backup plan with doors" is the bus naming what it refuses to be.
+The count (212 taps) and the clock (8:14) do the accusing; the excuse never raises its voice. Six weeks of silence against one wave is the whole betrayal, and "backup plan with doors" is the bus naming what it refuses to be. The 8:14 wave matters because it arrives only when the rider finally needs the bus again, turning a routine stop into a test of whether the bus is valued or merely used.
